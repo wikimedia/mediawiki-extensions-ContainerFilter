@@ -1,9 +1,16 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
+	"containerfilter-desc": "صفحے دے اندر مواد عنصر فلٹر کرݨ دی اجازت ݙیندی ہے",
+	"containerfilter-inspector-title": "مواد فلٹر",
+	"containerfilter-inspector-input-selector": "سلیکٹر",
+	"containerfilter-inspector-input-selector-placeholder": "فلٹر کرݨ آلی حد اپݨی مرضی مطابق بݨاوݨ کیتے سلیکٹر رلاؤ۔ وضاحت دے بغیر، فلٹرنگ \".wikitable tr\" نال تھیندی ہے",
+	"containerfiler-droplet-name": "مواد فلٹر",
+	"containerfiler-droplet-description": "تعریف تھیوݨ آلے علاقیاں وچ مواد دے مطابق فلٹر کرݨ دی اجازت ݙیندی ہے",
 	"containerfilter-input-aria-label": "چھاݨاں",
 	"containerfilter-filter-results-label": "$1 {{PLURAL:$1|نتیجہ|نتیجے}} لبھے"
 }
